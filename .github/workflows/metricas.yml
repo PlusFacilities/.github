@@ -2,7 +2,7 @@ name: Atualizar métricas
 
 on:
   schedule:
-    - cron: "45 7 * * *"
+    - cron: "45 10 * * *"
   workflow_dispatch:
 
 permissions:
