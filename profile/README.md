@@ -8,10 +8,10 @@ Números agregados de todos os repositórios da organização, atualizados autom
 <!--SEMANA:INICIO-->
 | Métrica | Esta semana | Semana passada | Variação |
 |---|---|---|---|
-| Commits | 178 | 102 | +75% |
+| Commits | 179 | 102 | +75% |
 | Issues abertas | 12 | 2 | +500% |
 | Issues fechadas | 11 | 7 | +57% |
-| **Total de atividades** | 201 | 111 | +81% |
+| **Total de atividades** | 202 | 111 | +82% |
 | Repositórios com commits | 2 | 2 | +0% |
 <!--SEMANA:FIM-->
 
@@ -41,7 +41,7 @@ Números agregados de todos os repositórios da organização, atualizados autom
 <!--SEMANAL:INICIO-->
 | Semana | Commits | Issues abertas | Issues fechadas | Total |
 |---|---|---|---|---|
-| Semana de 07/12 | 178 | 12 | 11 | 201 |
+| Semana de 07/12 | 179 | 12 | 11 | 202 |
 | Semana de 30/11 | 102 | 2 | 7 | 111 |
 | Semana de 23/11 | 140 | 21 | 21 | 182 |
 | Semana de 16/11 | 58 | 0 | 0 | 58 |
