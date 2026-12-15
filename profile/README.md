@@ -1,18 +1,18 @@
 ## Produtividade
 
 Números agregados de todos os repositórios da organização, atualizados automaticamente todos os dias.
-**Última atualização:** <!--ATUALIZADO:INICIO-->13/12/2026<!--ATUALIZADO:FIM-->
+**Última atualização:** <!--ATUALIZADO:INICIO-->15/12/2026<!--ATUALIZADO:FIM-->
 
 ### Resumo da semana
 
 <!--SEMANA:INICIO-->
 | Métrica | Esta semana | Semana passada | Variação |
 |---|---|---|---|
-| Commits | 180 | 102 | +76% |
-| Issues abertas | 12 | 2 | +500% |
-| Issues fechadas | 11 | 7 | +57% |
-| **Total de atividades** | 203 | 111 | +83% |
-| Repositórios com commits | 2 | 2 | +0% |
+| Commits | 48 | 183 | -74% |
+| Issues abertas | 5 | 12 | -58% |
+| Issues fechadas | 4 | 11 | -64% |
+| **Total de atividades** | 57 | 206 | -72% |
+| Repositórios com commits | 1 | 2 | -50% |
 <!--SEMANA:FIM-->
 
 ### Dia a dia (últimos 10 dias úteis)
@@ -22,7 +22,8 @@ Números agregados de todos os repositórios da organização, atualizados autom
 <!--DIARIO:INICIO-->
 | Dia | Commits | Issues abertas | Issues fechadas | Total |
 |---|---|---|---|---|
-| sex 11/12 | 50 | 3 | 3 | 56 |
+| seg 14/12 | 48 | 5 | 4 | 57 |
+| sex 11/12 | 52 | 3 | 3 | 58 |
 | qui 10/12 | 27 | 2 | 2 | 31 |
 | qua 09/12 | 52 | 4 | 4 | 60 |
 | ter 08/12 | 15 | 0 | 0 | 15 |
@@ -31,7 +32,6 @@ Números agregados de todos os repositórios da organização, atualizados autom
 | qui 03/12 | 31 | 0 | 2 | 33 |
 | qua 02/12 | 11 | 0 | 1 | 12 |
 | ter 01/12 | 21 | 0 | 2 | 23 |
-| seg 30/11 | 18 | 0 | 0 | 18 |
 <!--DIARIO:FIM-->
 
 ### Semana a semana (últimas 12 semanas)
@@ -41,7 +41,8 @@ Números agregados de todos os repositórios da organização, atualizados autom
 <!--SEMANAL:INICIO-->
 | Semana | Commits | Issues abertas | Issues fechadas | Total |
 |---|---|---|---|---|
-| Semana de 07/12 | 180 | 12 | 11 | 203 |
+| Semana de 14/12 | 48 | 5 | 4 | 57 |
+| Semana de 07/12 | 183 | 12 | 11 | 206 |
 | Semana de 30/11 | 102 | 2 | 7 | 111 |
 | Semana de 23/11 | 140 | 21 | 21 | 182 |
 | Semana de 16/11 | 58 | 0 | 0 | 58 |
@@ -52,7 +53,6 @@ Números agregados de todos os repositórios da organização, atualizados autom
 | Semana de 12/10 | 0 | 0 | 0 | 0 |
 | Semana de 05/10 | 0 | 0 | 0 | 0 |
 | Semana de 28/09 | 0 | 0 | 0 | 0 |
-| Semana de 21/09 | 0 | 0 | 0 | 0 |
 <!--SEMANAL:FIM-->
 
 ### Linguagens mais usadas
