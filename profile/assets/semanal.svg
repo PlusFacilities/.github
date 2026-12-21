@@ -4,38 +4,38 @@
 <line class="l" x1="40" y1="204" x2="720" y2="204"/>
 <rect class="b" x="48.5" y="204.0" width="39.7" height="0.0" rx="3"/>
 <text class="r" x="68.3" y="199.0" text-anchor="middle">0</text>
-<text class="r" x="68.3" y="222" text-anchor="middle">28/09</text>
+<text class="r" x="68.3" y="222" text-anchor="middle">05/10</text>
 <rect class="b" x="105.2" y="204.0" width="39.7" height="0.0" rx="3"/>
 <text class="r" x="125.0" y="199.0" text-anchor="middle">0</text>
-<text class="r" x="125.0" y="222" text-anchor="middle">05/10</text>
+<text class="r" x="125.0" y="222" text-anchor="middle">12/10</text>
 <rect class="b" x="161.8" y="204.0" width="39.7" height="0.0" rx="3"/>
 <text class="r" x="181.7" y="199.0" text-anchor="middle">0</text>
-<text class="r" x="181.7" y="222" text-anchor="middle">12/10</text>
+<text class="r" x="181.7" y="222" text-anchor="middle">19/10</text>
 <rect class="b" x="218.5" y="204.0" width="39.7" height="0.0" rx="3"/>
 <text class="r" x="238.3" y="199.0" text-anchor="middle">0</text>
-<text class="r" x="238.3" y="222" text-anchor="middle">19/10</text>
-<rect class="b" x="275.2" y="204.0" width="39.7" height="0.0" rx="3"/>
-<text class="r" x="295.0" y="199.0" text-anchor="middle">0</text>
-<text class="r" x="295.0" y="222" text-anchor="middle">26/10</text>
-<rect class="b" x="331.8" y="176.1" width="39.7" height="27.9" rx="3"/>
-<text class="r" x="351.7" y="171.1" text-anchor="middle">35</text>
-<text class="r" x="351.7" y="222" text-anchor="middle">02/11</text>
-<rect class="b" x="388.5" y="136.3" width="39.7" height="67.7" rx="3"/>
-<text class="r" x="408.3" y="131.3" text-anchor="middle">85</text>
-<text class="r" x="408.3" y="222" text-anchor="middle">09/11</text>
-<rect class="b" x="445.2" y="157.8" width="39.7" height="46.2" rx="3"/>
-<text class="r" x="465.0" y="152.8" text-anchor="middle">58</text>
-<text class="r" x="465.0" y="222" text-anchor="middle">16/11</text>
-<rect class="b" x="501.8" y="59.1" width="39.7" height="144.9" rx="3"/>
-<text class="r" x="521.7" y="54.1" text-anchor="middle">182</text>
-<text class="r" x="521.7" y="222" text-anchor="middle">23/11</text>
-<rect class="b" x="558.5" y="115.6" width="39.7" height="88.4" rx="3"/>
-<text class="r" x="578.3" y="110.6" text-anchor="middle">111</text>
-<text class="r" x="578.3" y="222" text-anchor="middle">30/11</text>
-<rect class="b" x="615.2" y="40.0" width="39.7" height="164.0" rx="3"/>
-<text class="r" x="635.0" y="35.0" text-anchor="middle">206</text>
-<text class="r" x="635.0" y="222" text-anchor="middle">07/12</text>
-<rect class="b" x="671.8" y="48.8" width="39.7" height="155.2" rx="3"/>
-<text class="r" x="691.7" y="43.8" text-anchor="middle">195</text>
-<text class="r" x="691.7" y="222" text-anchor="middle">14/12</text>
+<text class="r" x="238.3" y="222" text-anchor="middle">26/10</text>
+<rect class="b" x="275.2" y="176.1" width="39.7" height="27.9" rx="3"/>
+<text class="r" x="295.0" y="171.1" text-anchor="middle">35</text>
+<text class="r" x="295.0" y="222" text-anchor="middle">02/11</text>
+<rect class="b" x="331.8" y="136.3" width="39.7" height="67.7" rx="3"/>
+<text class="r" x="351.7" y="131.3" text-anchor="middle">85</text>
+<text class="r" x="351.7" y="222" text-anchor="middle">09/11</text>
+<rect class="b" x="388.5" y="157.8" width="39.7" height="46.2" rx="3"/>
+<text class="r" x="408.3" y="152.8" text-anchor="middle">58</text>
+<text class="r" x="408.3" y="222" text-anchor="middle">16/11</text>
+<rect class="b" x="445.2" y="59.1" width="39.7" height="144.9" rx="3"/>
+<text class="r" x="465.0" y="54.1" text-anchor="middle">182</text>
+<text class="r" x="465.0" y="222" text-anchor="middle">23/11</text>
+<rect class="b" x="501.8" y="115.6" width="39.7" height="88.4" rx="3"/>
+<text class="r" x="521.7" y="110.6" text-anchor="middle">111</text>
+<text class="r" x="521.7" y="222" text-anchor="middle">30/11</text>
+<rect class="b" x="558.5" y="40.0" width="39.7" height="164.0" rx="3"/>
+<text class="r" x="578.3" y="35.0" text-anchor="middle">206</text>
+<text class="r" x="578.3" y="222" text-anchor="middle">07/12</text>
+<rect class="b" x="615.2" y="48.0" width="39.7" height="156.0" rx="3"/>
+<text class="r" x="635.0" y="43.0" text-anchor="middle">196</text>
+<text class="r" x="635.0" y="222" text-anchor="middle">14/12</text>
+<rect class="b" x="671.8" y="204.0" width="39.7" height="0.0" rx="3"/>
+<text class="r" x="691.7" y="199.0" text-anchor="middle">0</text>
+<text class="r" x="691.7" y="222" text-anchor="middle">21/12</text>
 </svg>
