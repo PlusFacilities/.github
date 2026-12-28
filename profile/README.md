@@ -1,17 +1,17 @@
 ## Produtividade
 
 Números agregados de todos os repositórios da organização, atualizados automaticamente todos os dias.
-**Última atualização:** <!--ATUALIZADO:INICIO-->27/12/2026<!--ATUALIZADO:FIM-->
+**Última atualização:** <!--ATUALIZADO:INICIO-->28/12/2026<!--ATUALIZADO:FIM-->
 
 ### Resumo da semana
 
 <!--SEMANA:INICIO-->
 | Métrica | Esta semana | Semana passada | Variação |
 |---|---|---|---|
-| Commits | 6 | 165 | -96% |
-| Issues abertas | 0 | 16 | -100% |
-| Issues fechadas | 0 | 15 | -100% |
-| **Total de atividades** | 6 | 196 | -97% |
+| Commits | 39 | 10 | +290% |
+| Issues abertas | 4 | 0 | novo |
+| Issues fechadas | 4 | 0 | novo |
+| **Total de atividades** | 47 | 10 | +370% |
 | Repositórios com commits | 1 | 2 | -50% |
 <!--SEMANA:FIM-->
 
@@ -24,7 +24,7 @@ Números agregados de todos os repositórios da organização, atualizados autom
 |---|---|---|---|---|
 | sex 25/12 | 1 | 0 | 0 | 1 |
 | qui 24/12 | 1 | 0 | 0 | 1 |
-| qua 23/12 | 1 | 0 | 0 | 1 |
+| qua 23/12 | 4 | 0 | 0 | 4 |
 | ter 22/12 | 1 | 0 | 0 | 1 |
 | seg 21/12 | 1 | 0 | 0 | 1 |
 | sex 18/12 | 27 | 4 | 5 | 36 |
@@ -41,7 +41,8 @@ Números agregados de todos os repositórios da organização, atualizados autom
 <!--SEMANAL:INICIO-->
 | Semana | Commits | Issues abertas | Issues fechadas | Total |
 |---|---|---|---|---|
-| Semana de 21/12 | 6 | 0 | 0 | 6 |
+| Semana de 28/12 | 39 | 4 | 4 | 47 |
+| Semana de 21/12 | 10 | 0 | 0 | 10 |
 | Semana de 14/12 | 165 | 16 | 15 | 196 |
 | Semana de 07/12 | 183 | 12 | 11 | 206 |
 | Semana de 30/11 | 102 | 2 | 7 | 111 |
@@ -52,7 +53,6 @@ Números agregados de todos os repositórios da organização, atualizados autom
 | Semana de 26/10 | 0 | 0 | 0 | 0 |
 | Semana de 19/10 | 0 | 0 | 0 | 0 |
 | Semana de 12/10 | 0 | 0 | 0 | 0 |
-| Semana de 05/10 | 0 | 0 | 0 | 0 |
 <!--SEMANAL:FIM-->
 
 ### Linguagens mais usadas
